@@ -24,6 +24,13 @@ Een multiplayer VR-horrorspel in een mijn, voor **Meta Quest 3 en 3S**. Hak erts
 | Dynamiet | Koop het naast de rugzakken, zwaai je linkerarm en druk op Y. Een geraakt monster kan bijna niet meer lopen |
 | Rugzak, MineCoins en volgend level | Kijk op je pols |
 
+## Hoe het werkt
+
+- **Lift:** stap in de lift, kies een grot en blijf staan. Voor diepere grotten heb je een hoger level nodig.
+- **Monsters:** ze komen als ze je lamp zien of als je dichtbij bent. Loop weg en doe je lamp uit om ze kwijt te raken.
+- **Monster zijn** (Imposter Mine en Be the Monster): pak een miner vast met grip en trek hard. De baas van de kamer kiest hoeveel monsters er zijn.
+- **Opdrachten:** op het bord YOU, voor gratis dynamiet.
+
 ## Updaten
 
 Vanaf versie 1.3 kan dat in het spel: **SETTINGS > UPDATE** of **NEWS AND UPDATE** in het hoofdmenu. Je headset vraagt daarna zelf of je wilt installeren.
@@ -32,6 +39,6 @@ Vanaf versie 1.3 kan dat in het spel: **SETTINGS > UPDATE** of **NEWS AND UPDATE
 
 Ga in de hub naar **PLAY TOGETHER**, kies **CREATE PRIVATE ROOM** en geef de code door. Je vriend kiest **JOIN WITH CODE**. Het werkt via internet, tot 8 spelers. Iedereen heeft dezelfde versie nodig.
 
-Be the Monster: kies een map. Eén speler wordt het monster, de rest moet 3 minuten overleven.
+Be the Monster: kies een map. De baas van de kamer kiest hoeveel spelers monster worden, de rest moet 3 minuten overleven.
 
 De broncode staat niet in deze repository.
